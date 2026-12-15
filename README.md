@@ -1,9 +1,20 @@
 # k8s-dev-scripts
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Kubernetes 1.37](https://img.shields.io/badge/Kubernetes-1.37%20in%20Docker-326ce5?logo=kubernetes&logoColor=white)](https://kubernetes.io/)
-[![Environments](https://img.shields.io/badge/environments-6-0a7bbb)](#environments)
-[![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-fe5196?logo=conventionalcommits&logoColor=white)](CONTRIBUTING.md#commits)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Kubernetes: 1.37 via kubeadm](https://img.shields.io/badge/Kubernetes-1.37%20via%20kubeadm-326ce5?logo=kubernetes&logoColor=white)](#how-it-works)
+[![cluster: one Docker container, containerd inside](https://img.shields.io/badge/cluster-one%20Docker%20container%2C%20containerd%20inside-2496ed?logo=docker&logoColor=white)](#how-it-works)
+[![ingress: Traefik → *.localhost](https://img.shields.io/badge/ingress-Traefik%20%E2%86%92%20%2A.localhost-24a1c1?logo=traefikproxy&logoColor=white)](#environments)
+[![web: Django · Drupal 11 · Joomla · LAMP · Laravel · WordPress](https://img.shields.io/badge/web-Django%20%C2%B7%20Drupal%2011%20%C2%B7%20Joomla%20%C2%B7%20LAMP%20%C2%B7%20Laravel%20%C2%B7%20WordPress-0a7bbb)](#environments)
+[![databases: MariaDB 13.1 · PostgreSQL 19](https://img.shields.io/badge/databases-MariaDB%2013.1%20%C2%B7%20PostgreSQL%2019-003545?logo=mariadb&logoColor=white)](#environments)
+[![monitoring: VictoriaMetrics 1.158 · Grafana 13.4](https://img.shields.io/badge/monitoring-VictoriaMetrics%201.158%20%C2%B7%20Grafana%2013.4-f46800?logo=grafana&logoColor=white)](#environments)
+[![host needs: only Bash + Docker, no kubectl](https://img.shields.io/badge/host%20needs-only%20Bash%20%2B%20Docker%2C%20no%20kubectl-555555)](#requirements)
+[![resources: 4 GB RAM · 5–15 GB disk](https://img.shields.io/badge/resources-4%20GB%20RAM%20%C2%B7%205%E2%80%9315%20GB%20disk-d97706)](#requirements)
+[![security: local experiments only](https://img.shields.io/badge/security-local%20experiments%20only-b60205)](#environments)
+[![run: ./project.sh start](https://img.shields.io/badge/run-.%2Fproject.sh%20start-333333?logo=gnubash&logoColor=white)](#usage)
+[![platform: GNU/Linux](https://img.shields.io/badge/platform-GNU%2FLinux-fcc624?logo=linux&logoColor=white)](#requirements)
+[![lint: ShellCheck](https://img.shields.io/badge/lint-ShellCheck-4b5563)](CONTRIBUTING.md)
+[![Conventional Commits: 1.0.0](https://img.shields.io/badge/Conventional%20Commits-1.0.0-fe5196?logo=conventionalcommits&logoColor=white)](CONTRIBUTING.md#commits)
+[![Last commit](https://img.shields.io/github/last-commit/aljazmc/k8s-dev-scripts?logo=github&logoColor=white)](https://github.com/aljazmc/k8s-dev-scripts/commits/main)
 
 **Web development environments in Kubernetes, one command each.** Pick Django,
 Drupal, Joomla, LAMP, Laravel or WordPress. `./project.sh start` runs it in
