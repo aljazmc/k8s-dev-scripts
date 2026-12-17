@@ -543,7 +543,7 @@ spec:
             containers:
                 ## waits for the commands of project.sh
                 - name: composer
-                  image: composer:2.11.3
+                  image: composer:2.11.4
                   command: [ sleep, infinity ]
                   workingDir: /app
                   env:

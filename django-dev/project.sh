@@ -604,7 +604,7 @@ EOF
 
     run django/django sh -c " \
         [ -d .venv ] || python3 -m venv .venv \
-        && pip install pip==26.3 \
+        && pip install pip==26.3.1 \
         && pip install -r requirements.txt"
 
     if [[ ! -f manage.py ]]; then
