@@ -10,7 +10,7 @@ PROJECT_GID=$(id -g)
 CLUSTER=k8s-dev ## the container with Kubernetes, shared by all environments
 NODE_IMAGE_VERSION=v1.37.0@sha256:a1ed56cfb0e7b93589bdf97c8cd566405a265939e3620fc4f5de89adff580ae5 ## kindest/node, with the digest of the release of kind
 TRAEFIK_VERSION=v3.8.2
-PHP_VERSION=8.6.0
+PHP_VERSION=8.6.1
 WORDPRESS_VERSION=7.2.0
 WPCLI_VERSION=3.0.1
 YARN_VERSION=4.19.0
@@ -808,7 +808,7 @@ install() {
             wp-coding-standards/wpcs:3.4.1 \
             sirbrillig/phpcs-variable-analysis:3.0.0 \
             phpcompatibility/phpcompatibility-wp:2.1.8 \
-            phpunit/phpunit:13.5.2 \
+            phpunit/phpunit:13.5.4 \
             spatie/phpunit-watcher:1.25.0
         cp vendor/wp-coding-standards/wpcs/phpcs.xml.dist.sample phpcs.xml
 

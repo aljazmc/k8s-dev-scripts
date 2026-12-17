@@ -10,7 +10,7 @@ PROJECT_GID=$(id -g)
 CLUSTER=k8s-dev ## the container with Kubernetes, shared by all environments
 NODE_IMAGE_VERSION=v1.37.0@sha256:a1ed56cfb0e7b93589bdf97c8cd566405a265939e3620fc4f5de89adff580ae5 ## kindest/node, with the digest of the release of kind
 TRAEFIK_VERSION=v3.8.2
-PHP_VERSION=8.6.0
+PHP_VERSION=8.6.1
 
 ## Functions: the cluster, the same in every environment
 
@@ -648,16 +648,16 @@ install() {
 
         ## the project asks for ranges of these
         composer require --no-update \
-            laravel/framework:13.46.0 \
+            laravel/framework:13.48.0 \
             laravel/tinker:3.2.0
         composer require --no-update --dev \
             fakerphp/faker:1.24.1 \
             laravel/pail:1.3.0 \
             laravel/pao:1.1.6 \
-            laravel/pint:1.32.3 \
+            laravel/pint:1.33.0 \
             mockery/mockery:1.6.15 \
             nunomaduro/collision:8.9.6 \
-            phpunit/phpunit:12.5.45
+            phpunit/phpunit:12.5.50
         npm pkg set \
             devDependencies.@tailwindcss/vite=4.3.5 \
             devDependencies.concurrently=10.1.0 \
