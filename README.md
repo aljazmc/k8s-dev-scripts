@@ -4,7 +4,7 @@
 [![Kubernetes: 1.37 via kubeadm](https://img.shields.io/badge/Kubernetes-1.37%20via%20kubeadm-326ce5?logo=kubernetes&logoColor=white)](#how-it-works)
 [![cluster: one Docker container, containerd inside](https://img.shields.io/badge/cluster-one%20Docker%20container%2C%20containerd%20inside-2496ed?logo=docker&logoColor=white)](#how-it-works)
 [![ingress: Traefik → *.localhost](https://img.shields.io/badge/ingress-Traefik%20%E2%86%92%20%2A.localhost-24a1c1?logo=traefikproxy&logoColor=white)](#environments)
-[![web: Django · Drupal 11 · Joomla · LAMP · Laravel · WordPress](https://img.shields.io/badge/web-Django%20%C2%B7%20Drupal%2011%20%C2%B7%20Joomla%20%C2%B7%20LAMP%20%C2%B7%20Laravel%20%C2%B7%20WordPress-0a7bbb)](#environments)
+[![web: Django · Drupal 11 · Joomla · LAMP · Laravel · Moodle · WordPress](https://img.shields.io/badge/web-Django%20%C2%B7%20Drupal%2011%20%C2%B7%20Joomla%20%C2%B7%20LAMP%20%C2%B7%20Laravel%20%C2%B7%20Moodle%20%C2%B7%20WordPress-0a7bbb)](#environments)
 [![databases: MariaDB 13.1 · PostgreSQL 19](https://img.shields.io/badge/databases-MariaDB%2013.1%20%C2%B7%20PostgreSQL%2019-003545?logo=mariadb&logoColor=white)](#environments)
 [![monitoring: VictoriaMetrics 1.158 · Grafana 13.4](https://img.shields.io/badge/monitoring-VictoriaMetrics%201.158%20%C2%B7%20Grafana%2013.4-f46800?logo=grafana&logoColor=white)](#environments)
 [![host needs: only Bash + Docker, no kubectl](https://img.shields.io/badge/host%20needs-only%20Bash%20%2B%20Docker%2C%20no%20kubectl-555555)](#requirements)
@@ -17,7 +17,7 @@
 [![Last commit](https://img.shields.io/github/last-commit/aljazmc/k8s-dev-scripts?logo=github&logoColor=white)](https://github.com/aljazmc/k8s-dev-scripts/commits/main)
 
 **Web development environments in Kubernetes, each started with a single command.**
-Choose Django, Drupal, Joomla, LAMP, Laravel or WordPress. `./project.sh start` runs it in
+Choose Django, Drupal, Joomla, LAMP, Laravel, Moodle or WordPress. `./project.sh start` runs it in
 [Kubernetes](https://kubernetes.io/), and can monitor it with VictoriaMetrics and
 Grafana. Kubernetes itself runs in a Docker container, so Docker is the only
 requirement on the host.
@@ -70,6 +70,7 @@ Each environment's `README.md` lists its passwords and additional commands.
 | [joomla-dev](joomla-dev/) | Joomla, MariaDB, phpMyAdmin | http://joomla-dev.localhost |
 | [lamp-dev](lamp-dev/) | Apache, PHP 8.6, MariaDB, phpMyAdmin | http://lamp-dev.localhost |
 | [laravel-dev](laravel-dev/) | Laravel, MariaDB, phpMyAdmin, Node.js | http://laravel-dev.localhost |
+| [moodle-dev](moodle-dev/) | Moodle 5.3, MariaDB, phpMyAdmin | http://moodle-dev.localhost |
 | [wordpress-dev](wordpress-dev/) | WordPress, MariaDB, phpMyAdmin, Node.js | http://wordpress-dev.localhost |
 | **Monitoring** | | |
 | [victoriametrics-lab](victoriametrics-lab/) | VictoriaMetrics, Grafana | http://victoriametrics-lab.localhost |
@@ -163,7 +164,7 @@ An environment is a directory containing up to three files; git ignores everythi
 | File | Purpose |
 | --- | --- |
 | `project.sh` | Writes `k8s.yml` and the example, installs their dependencies and runs them. |
-| `Dockerfile` | Builds the image; `joomla-dev` and `wordpress-dev` use prebuilt official images instead. |
+| `Dockerfile` | Builds the image; `joomla-dev`, `moodle-dev` and `wordpress-dev` use prebuilt images instead. |
 | `README.md` | Documents the environment. |
 
 `start`:
